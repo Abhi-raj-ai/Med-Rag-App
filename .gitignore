@@ -1,0 +1,18 @@
+# Python environments, bytecode, and common tool caches.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local credentials and database files.
+.env
+*.sqlite
+*.sqlite3
+*.db
+
+# Keep source datasets and generated outputs local.
+data/raw/kent/
+data/processed/kent/
+data/reports/
